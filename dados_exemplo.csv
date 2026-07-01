@@ -1,0 +1,31 @@
+Data,Tipo,Valor,Categoria,Forma de Pagamento,Descrição,Observação,Banco
+23/06/2026,Saldo inicial,"150,00",Saldo inicial,,Saldo inicial,,Nubank
+23/06/2026,Saldo inicial,"80,00",Saldo inicial,,Saldo inicial,,Santander
+23/06/2026,Saldo inicial,"45,00",Saldo inicial,,Saldo inicial,,Dinheiro
+23/06/2026,Receita,"100,31",Aplicativos de transporte,Pix,Corridas Uber,,Santander
+23/06/2026,Despesa,"23,86",Alimentação,Dinheiro,Supermercado,,Dinheiro
+24/06/2026,Receita,"38,03",Aplicativos de transporte,Dinheiro,Corrida em espécie,,Dinheiro
+24/06/2026,Despesa,"81,25",Alimentação,Pix,Supermercado,,Nubank
+25/06/2026,Receita,"144,75",Aplicativos de transporte,Pix,Aplicativo 99,,Nubank
+25/06/2026,Receita,"31,97",Aplicativos de transporte,Pix,Corridas Urbano Norte,,Santander
+25/06/2026,Despesa,"29,27",Pet,Cartão de Débito,Ração,,Nubank
+26/06/2026,Receita,"53,48",Aplicativos de transporte,Pix,Corridas Uber,,Santander
+26/06/2026,Receita,"121,44",Aplicativos de transporte,Pix,Corridas Uber,,Santander
+26/06/2026,Despesa,"78,15",Alimentação,Cartão de Débito,Padaria,,Nubank
+26/06/2026,Despesa,"116,80",Pet,Cartão de Débito,Ração,,Nubank
+26/06/2026,Despesa,"100,08",Compras,Pix,Farmácia,,Nubank
+27/06/2026,Receita,"104,10",Aplicativos de transporte,Pix,Aplicativo 99,,Nubank
+27/06/2026,Despesa,"68,81",Combustível,Cartão de Débito,Posto,,Nubank
+28/06/2026,Receita,"124,45",Aplicativos de transporte,Pix,Aplicativo 99,,Nubank
+28/06/2026,Receita,"98,89",Aplicativos de transporte,Pix,Aplicativo 99,,Nubank
+28/06/2026,Despesa,"91,21",Combustível,Dinheiro,Posto,,Dinheiro
+28/06/2026,Despesa,"41,20",Compras,Dinheiro,Farmácia,,Dinheiro
+28/06/2026,Despesa,"91,88",Pet,Cartão de Débito,Ração,,Nubank
+29/06/2026,Receita,"44,29",Aplicativos de transporte,Pix,Corridas Urbano Norte,,Santander
+29/06/2026,Despesa,"18,27",Alimentação,Cartão de Débito,Padaria,,Nubank
+30/06/2026,Receita,"157,50",Aplicativos de transporte,Pix,Aplicativo 99,,Nubank
+30/06/2026,Receita,"66,33",Aplicativos de transporte,Dinheiro,Corrida em espécie,,Dinheiro
+30/06/2026,Despesa,"81,68",Alimentação,Dinheiro,Supermercado,,Dinheiro
+25/06/2026,Transferencia,"100,00",Transferencia,Pix,Saída para Nubank,,Santander
+25/06/2026,Transferencia,"100,00",Transferencia,Pix,Entrada do Santander,,Nubank
+26/06/2026,Transferencia,"50,00",Transferencia,Pix,Saída para caixinha Emergência,,Nubank

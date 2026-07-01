@@ -1,0 +1,13 @@
+# Dados financeiros pessoais - NÃO publicar
+*.xlsx
+*.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+credenciais.json
